@@ -1,0 +1,12 @@
+{
+  "keys": [
+    {
+      "kty": "RSA",
+      "alg": "RS384",
+      "use": "sig",
+      "kid": "my-practice-key-1",
+      "n": "wvNQKXH2sCTNw7YGTsQBsNsHfMpbw2A-MpIiyr2vm5Lkvugn0z4O2aJlaQjMFsV5Emt8bMmKfrMwCigfzz_aI7rBXedAZZRcvNcZDVWsYoDgRkpReDmcjnuCDMcsKC5vNHggPvaQ1ImtpjfnsAefk0HlrljaUrNXoXhaq2DG7MpvCcqEdXzcqJF2TI1hawHQySYvd9CeT2ajH_QYl8SWfECrfXdekrRvyw0xzWWNS73ZGDKfw8EuXoDw-SowHfHLHoGfOGnP0CeiO8F6Z6taJ49WUgNnk8VLZ-SYAEA9tfJONSf_LpE2R-dwpdcC-8nBpoHfLPPkhYF1NLVBo4xHJQ",
+      "e": "AQAB"
+    }
+  ]
+}
